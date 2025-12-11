@@ -1,0 +1,29 @@
+# Text files
+*.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Output files
+resumes/
+*.pdf
+job_applications.json
+
+# OS files
+.DS_Store
+Thumbs.db
