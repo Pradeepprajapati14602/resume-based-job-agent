@@ -1,0 +1,17 @@
+pypdf2
+PyMuPDF
+requests
+beautifulsoup4
+lxml
+selenium
+webdriver-manager
+python-dotenv
+openai
+anthropic
+reportlab
+langchain
+langchain-community
+chromadb
+python-dotenv
+flask
+flask-cors
